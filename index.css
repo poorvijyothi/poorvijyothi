@@ -1,0 +1,24 @@
+import socket
+def dns_lookup(domain):
+    try:
+       ip_address=socket.gethostbyname(domain)
+       print(f"domain:{domain}")
+       print(f"resolved ip:{ip_address}")
+    except socket.gaierror as e:
+        print(f"failed to resolve {domain}:{e}")
+if __name__=="__main__":
+      domain_name=input("enter a domain name:")
+      dns_lookup(domain_name)
+
+import socket
+def dns_lookup(domain):
+    try:
+       ip_address=socket.gethostbyname(domain)
+       print(f"domain:{domain}")
+       print(f"resolved ip:{ip_address}")
+    except socket.gaierror as e:
+        print(f"failed to resolve {domain}:{e}")
+if __name__=="__main__":
+      domain_name=input("enter a domain name:")
+      dns_lookup(domain_name)
+
